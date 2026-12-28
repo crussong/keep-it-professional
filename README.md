@@ -1,3 +1,5 @@
+![Keep It Professional](pictures/keep-it-professional.jpg)
+
 # Keep It Professional
 
 A criminal profile that forgives you. A small mod for GTA VI, story mode.
