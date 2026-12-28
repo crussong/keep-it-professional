@@ -1,0 +1,9 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "keep-it-professional",
+  "name": "Keep It Professional",
+  "version": "1.0.0",
+  "author": "Crussong",
+  "description": "Criminal profile: easier to become and stay Professional, much harder to end up Psycho or Irredeemable.",
+  "entry": "scripts/main.luau"
+}
