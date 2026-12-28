@@ -2,7 +2,7 @@
 
 # Keep It Professional
 
-A criminal profile that forgives you. A small mod for GTA VI, story mode.
+Sometimes you just want to play GTA like GTA. This small mod for GTA VI, story mode, lets you go wild now and then without wrecking your criminal profile right away. A rampage still counts, just not nearly as much.
 
 The game keeps a hidden number for Jason and one for Lucia. Clean work moves it up, violence moves it down, and that makes you Professional, Hardened, Violent, Psycho or in the end Irredeemable. This mod changes how much each deed counts.
 
@@ -15,7 +15,7 @@ The game keeps a hidden number for Jason and one for Lucia. Clean work moves it 
 
 - **Professional:** you get there about twice as fast, and it takes about twice as many mistakes to lose it. One mistake no longer costs you the whole level.
 - **Psycho:** takes about three times as much violence as before.
-- **Irredeemable:** getting from Psycho to where it becomes a risk takes about ten times as much. It can still happen if you really want it to.
+- **Irredeemable:** getting from Psycho to where it becomes a risk takes up to ten times as much. It can still happen if you really want it to.
 
 ## What stays the same
 
